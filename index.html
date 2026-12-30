@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net/npm/firebase@10.12.2/ https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/ https://cdn.jsdelivr.net/npm/nsfwjs@4.2.1/ https://apis.google.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.giphy.com https://*.googleusercontent.com; font-src 'self'; connect-src 'self' data: blob: https://*.googleapis.com https://api.open-meteo.com https://api.giphy.com; frame-src https://p3rl-f2bd4.firebaseapp.com https://accounts.google.com https://apis.google.com; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>P5RL</title>
+<meta name="description" content="Persona 5 Royal style social stats for real life. A free fan project.">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="P5RL">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <main id="home">
+    <svg id="bg" preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 860" aria-hidden="true"></svg>
+    <svg id="star" role="img"></svg>
+    <div id="hud"></div>
+    <div id="tr"></div>
+    <nav id="bar">
+      <button data-do="open" data-v="act" data-quiet="1" class="main">Activities</button>
+      <button data-do="new">New</button>
+      <button data-do="hang">Hang Out</button>
+      <button data-do="menu">Menu</button>
+    </nav>
+  </main>
+  <section id="page" aria-live="off"><div id="pbg" aria-hidden="true"></div><header id="phead"></header><div id="pbody"></div>
+    <footer id="pfoot"><p id="phelp"></p><button class="key" data-do="back" data-quiet="1"><b>B</b><span>Back</span></button></footer></section>
+  <section id="menu" aria-label="Menu"></section>
+  <div id="sheet" role="dialog" aria-modal="true"><div id="sbox"></div></div>
+  <div id="und"></div>
+  <div id="pt"><svg id="ps" aria-hidden="true"></svg></div>
+  <div id="fx"></div>
+  <svg id="nt" aria-hidden="true"></svg>
+  <button id="next" aria-label="Next"></button>
+  <div id="nd"></div>
+  <div id="toast" role="status"></div>
+</div>
+<script src="js/art.js" integrity="sha384-5bbZsghkwBPb5xPEloHmKSVJQaOPQIfHOO8z1WO77gxOcVNEGFPbStNKiypfOCjt"></script>
+<script src="js/app.js" integrity="sha384-8763P2ZZsYdVqvqnOIef00Fs7/IAi31zgl2/DBxpjfwgpUB6QiJi9wmOKIjtyAsd"></script>
+</body>
+</html>

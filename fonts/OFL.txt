@@ -1,9 +1,7 @@
 digits.woff2: Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
 head.woff2: Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
-vow.woff2: Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display"
 text-ru.woff2: Copyright 2011 The Philosopher Project Authors (https://github.com/alexeiva/philosopher)
 head-ru.woff2: Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
-vow-ru.woff2: Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display"
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

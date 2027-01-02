@@ -1,0 +1,23 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths: ['P5RL.ipa']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publish the app files of this version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(unzip -p P5RL.ipa 'Payload/P5RL.app/Info.plist' | python3 -c "import plistlib,sys; print(plistlib.loads(sys.stdin.buffer.read())['CFBundleShortVersionString'])")
+          gh release view "v$V" && exit 0
+          gh release create "v$V" P5RL.ipa P5RL.apk --latest --title "P5RL $V" --notes "P5RL.ipa is for iPhone (iOS 15 or newer), P5RL.apk is for Android (8 or newer). Install it over the old one and don't delete the old app first, so your save stays. The steps are in the [README](https://github.com/P3RL-app/P5RL#readme)."

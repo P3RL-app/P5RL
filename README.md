@@ -8,8 +8,8 @@ P5RL is a free fan project and the sister app of [P3RL](https://github.com/P3RL-
 
 | Device | From the website | App file |
 | --- | --- | --- |
-| **iPhone** (IPA: iOS 15 or newer) | Safari → Share → Add to Home Screen | [Download P5RL.ipa](https://github.com/P3RL-app/P5RL/raw/main/P5RL.ipa) |
-| **Android** (APK: Android 8 or newer) | Chrome → ⋮ → Add to Home screen | [Download P5RL.apk](https://github.com/P3RL-app/P5RL/raw/main/P5RL.apk) |
+| **iPhone** (IPA: iOS 15 or newer) | Safari → Share → Add to Home Screen | [Download P5RL.ipa](https://github.com/P3RL-app/P5RL/releases/latest/download/P5RL.ipa) |
+| **Android** (APK: Android 8 or newer) | Chrome → ⋮ → Add to Home screen | [Download P5RL.apk](https://github.com/P3RL-app/P5RL/releases/latest/download/P5RL.apk) |
 
 It is made for a phone held upright. News, help and other players: [Discord](https://discord.gg/Dh4rHZqftt)
 
@@ -23,7 +23,7 @@ Nothing to download, and it always has the newest version.
 
 ## Android app (APK)
 
-1. Download [P5RL.apk](https://github.com/P3RL-app/P5RL/raw/main/P5RL.apk) and open it.
+1. Download [P5RL.apk](https://github.com/P3RL-app/P5RL/releases/latest/download/P5RL.apk) and open it.
 1. If Android says it can't install unknown apps, tap Settings, turn on Allow from this source, and go back.
 1. Tap Install, then Open.
 
@@ -31,7 +31,7 @@ Nothing to download, and it always has the newest version.
 
 It isn't on the App Store, so you sign it with your own Apple ID when you install it. A free one works.
 
-1. On a computer, download [P5RL.ipa](https://github.com/P3RL-app/P5RL/raw/main/P5RL.ipa).
+1. On a computer, download [P5RL.ipa](https://github.com/P3RL-app/P5RL/releases/latest/download/P5RL.ipa).
 1. Install [Sideloadly](https://sideloadly.io) or [AltStore](https://altstore.io) on the computer and connect your iPhone with a cable.
 1. Open P5RL.ipa in it, enter your Apple ID and start the install. Don't remove the app extensions, the widgets are one of them.
 1. On the iPhone, open Settings → General → VPN & Device Management, tap your Apple ID and tap Trust.
